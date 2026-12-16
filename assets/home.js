@@ -19,7 +19,7 @@ function render(){
  const visible=available.filter(s=>(!$('with-briefs').checked||byCode.has(s.code))&&[s.country,s.code,...(s.aliases||[])].some(name=>searchKey(name).includes(q)));
  if(!visible.some(s=>s.code===active)) active=availableStories.find(s=>visible.some(c=>c.code===s.code))?.code??visible[0]?.code;
  for(const b of $('regions').children)b.setAttribute('aria-pressed',b.textContent===region);
- $('coverage').textContent=`Sample edition · ${availableStories.length} of ${available.length} with briefs`;
+ $('coverage').textContent=`${availableStories.length} of ${available.length} with briefs`;
  $('countries').replaceChildren(...visible.map(s=>{
   const b=E('button','row',flag(s.code)+'  '+s.country);
   if(byCode.has(s.code)) b.append(E('small','has-brief','Brief available'));
