@@ -12,16 +12,17 @@
 <a class="skip" href="#main">Skip to content</a>
 <header><nav aria-label="Edition navigation"><a class="brand" href="@@ROOT@@index.html"><strong><img alt="" width="39" height="39" src="@@ROOT@@assets/twy.svg"><img class="wordmark" alt="The World, Yesterday" src="@@ROOT@@assets/masthead.svg"></strong></a><div id="regions"></div><time datetime="@@DATE@@">@@DATE_LABEL@@</time></nav></header>
 <main id="main">
-<div class="edition"><span class="kicker">The world edition</span><p id="coverage">Sample edition</p></div>
+<div class="edition"><span class="kicker">The world edition</span><p id="coverage" aria-live="polite">Sample edition</p></div>
 <div class="grid">
-<aside class="panel rail left"><h2>Countries</h2><label class="sr" for="q">Find a country</label><input id="q" type="search" placeholder="Find a country"><div id="countries"></div></aside>
+<aside class="panel rail left"><h2>Countries</h2><label class="sr" for="q">Find a country</label><input id="q" type="search" placeholder="Find a country"><label class="brief-filter"><input id="with-briefs" type="checkbox"> With a brief only</label><div id="countries" role="group" aria-label="Country results"></div></aside>
 <article class="panel story" aria-live="polite" id="story"></article>
 <aside class="panel rail right"><h2>More from this edition</h2><div id="headlines"></div></aside>
 </div>
-<details><summary>About this edition</summary>This sample edition demonstrates the layout with selected reporting. The stories are not verified national rankings, and this preview does not refresh automatically.</details>
+<details><summary>About this edition</summary>This sample edition demonstrates the layout with selected reporting. The directory lists the 193 UN members, two UN observer states, and four additional coverage entries (Taiwan, Kosovo, Cook Islands, and Niue). Inclusion is for browsing, not a statement about political status. The stories are not verified national rankings, and this preview does not refresh automatically.</details>
 </main>
 
 <script type="application/json" id="edition-data">@@STORIES@@</script>
+<script type="application/json" id="country-data">@@COUNTRIES@@</script>
 <script src="@@ROOT@@assets/home.js" defer></script>
 </body>
 </html>

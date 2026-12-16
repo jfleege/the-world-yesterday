@@ -14,3 +14,10 @@ nav .brand{color:inherit;text-decoration:none}.brief-layout{max-width:900px}.bri
 /* Only the shared site masthead uses the custom Chewy wordmark. */
 nav .brand .wordmark{width:214px;height:auto;flex:0 1 auto}
 @media(max-width:580px){nav .brand .wordmark{width:min(176px,54vw)}}
+
+/* Keep the full country directory usable without making the homepage 199 rows tall. */
+#countries{max-height:494px;overflow:auto;overscroll-behavior:contain}
+.rail .brief-filter{display:flex;align-items:center;gap:7px;font-size:.78rem;margin:5px 0 10px;color:var(--muted)}
+.rail .brief-filter input{width:auto;margin:0;accent-color:var(--accent)}
+#countries .has-brief{margin:3px 0 0;font-size:.68rem;font-weight:650}
+@media(max-width:580px){#countries{max-height:none}}
