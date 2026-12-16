@@ -7,7 +7,7 @@ python3 build.py
 python3 -m http.server 8000 --directory dist
 ```
 
-Open http://localhost:8000. No API key, npm install, or external assets required. Serve `dist/` to deploy; no deployment workflow is installed.
+Open http://localhost:8000. No API key, npm install, or external assets required. Serve `dist/` on other static hosts.
 
 - `templates/` and `assets/`: responsive three-column edition, shared masthead, country search, region filters, and dated standalone briefs.
 - `content/sample-edition.json`: twelve labeled demo stories, not measured popularity rankings. Edit the fixture to try a different edition.
@@ -18,3 +18,7 @@ Keep briefs in original English wording. Link to each source in its original lan
 Test: `python3 -m unittest discover -s editorial` and `python3 -m unittest test_build`.
 
 The shared masthead uses a custom hand-lettered SVG. Story headings keep the site’s serif font.
+
+## GitHub Pages
+
+This repository publishes from `main` / `(root)`. After changing edition content or templates, run `python3 build.py --pages` and commit the regenerated `index.html` and `briefs/` alongside the source changes. The `.nojekyll` marker serves the generated HTML directly.

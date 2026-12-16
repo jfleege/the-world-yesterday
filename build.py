@@ -1,5 +1,6 @@
 """Build the static sample edition with no dependencies or network access."""
 
+import argparse
 import json
 import re
 from datetime import date
@@ -53,9 +54,12 @@ def build(output: Path) -> None:
         path = output / name
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(html, encoding="utf-8")
-    copytree(ROOT / "assets", output / "assets", dirs_exist_ok=True)
+    if output.resolve() != ROOT:
+        copytree(ROOT / "assets", output / "assets", dirs_exist_ok=True)
     print(f"Built homepage and {len(stories)} briefs in {output}")
 
 
 if __name__ == "__main__":
-    build(ROOT / "dist")
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--pages", action="store_true", help="Generate pages in the repository root for GitHub Pages")
+    build(ROOT if parser.parse_args().pages else ROOT / "dist")
