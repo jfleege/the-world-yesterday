@@ -15,7 +15,6 @@ function render(){
  const visible=available.filter(s=>s.country.toLowerCase().includes(q));
  if(!visible.some(s=>s.code===active)) active=visible[0]?.code;
  for(const b of $('regions').children)b.setAttribute('aria-pressed',b.textContent===region);
- $('coverage').textContent='Sample edition · '+available.length+' '+(available.length===1?'country':'countries');
  $('countries').replaceChildren(...visible.map(s=>{const b=E('button','row',flag(s.code)+'  '+s.country);b.setAttribute('aria-current',s.code===active);b.onclick=()=>{active=s.code;render();$('countries').querySelector('[aria-current=true]')?.focus()};return b}));
  const current=visible.find(s=>s.code===active);
  if(!current){$('story').replaceChildren(E('p','empty','No countries match that search.'));$('headlines').replaceChildren();return}
