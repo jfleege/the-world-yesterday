@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="twy globe">
+<defs>
+  <linearGradient id="ocean" x1="0" x2="1" y1=".25" y2=".8" gradientUnits="objectBoundingBox">
+    <stop stop-color="#132F50"/><stop offset=".52" stop-color="#285B84"/><stop offset="1" stop-color="#477EAC"/>
+  </linearGradient>
+  <linearGradient id="land" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#CEDD9D"/><stop offset="1" stop-color="#97C279"/></linearGradient>
+  <clipPath id="rim"><circle cx="60" cy="60" r="57"/></clipPath>
+</defs>
+<circle cx="60" cy="60" r="57" fill="url(#ocean)"/>
+<g clip-path="url(#rim)"><g fill="#78A77D" opacity="0.49"><path d="M44 3 61 0 81 2 96 9 92 12 85 13 82 17 74 18 71 22 66 23 61 20 59 16 52 15 53 11 47 10Z"/>
+<path d="M18 96 24 99 30 99 34 105 41 106 43 111 49 113 47 118 31 116 20 109Z"/>
+<path d="M67 33 71 31 74 33 72 36 68 36Z M74 38 77 37 78 40 75 42 72 40Z M39 104 43 104 44 107 41 109 38 108Z M49 111 52 110 54 112 51 114Z"/></g>
+  
+  <g fill="url(#land)">
+    <path id="letter-t" d="M32 22 Q35 19 40 21 Q40 27 34 42 L42 44 Q43 45 42 51 L40 53 31 50 Q28 58 23 74 Q20 85 29 88 L34 89 Q35 91 32 97 Q28 99 21 95 Q11 90 14 78 Q16 69 22 48 L15 46 Q13 44 16 38 Q17 36 25 39 Q28 28 32 22Z"/>
+    <path id="letter-w" d="M38 60 Q40 57 46 59 Q48 70 50 83 Q51 86 52 83 Q56 73 59 63 Q60 60 65 61 L69 62 Q70 73 72 85 Q77 70 79 57 Q81 54 86 56 Q85 72 77 94 Q75 98 69 96 Q65 93 64 86 L62 75 Q58 85 55 94 Q52 98 46 95 Q42 83 40 70Z"/>
+    <path id="letter-y" d="M81 39 Q84 35 89 35 Q93 44 99 53 Q100 45 99 35 Q100 32 107 32 Q110 47 108 63 Q106 89 89 103 Q84 107 77 110 Q74 110 73 105 Q73 102 78 100 Q94 94 99 70 Q98 66 93 60 Q85 51 81 39Z"/>
+  </g>
+</g>
+<circle cx="60" cy="60" r="56.5" fill="none" stroke="#A8C7D5" stroke-opacity=".33"/>
+</svg>
