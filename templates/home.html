@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A short English briefing with a lead story from each country.">
+<title>The World, Yesterday</title>
+<link rel="icon" href="@@ROOT@@assets/twy.svg" type="image/svg+xml">
+<link rel="stylesheet" href="@@ROOT@@assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><nav aria-label="Edition navigation"><a class="brand" href="@@ROOT@@index.html"><strong><img alt="" width="39" height="39" src="@@ROOT@@assets/twy.svg"><img class="wordmark" alt="The World, Yesterday" src="@@ROOT@@assets/masthead.svg"></strong></a><div id="regions"></div><time datetime="@@DATE@@">@@DATE_LABEL@@</time></nav></header>
+<main id="main">
+<div class="edition"><span class="kicker">The world edition</span><p id="coverage">Sample edition</p></div>
+<div class="grid">
+<aside class="panel rail left"><h2>Countries</h2><label class="sr" for="q">Find a country</label><input id="q" type="search" placeholder="Find a country"><div id="countries"></div></aside>
+<article class="panel story" aria-live="polite" id="story"></article>
+<aside class="panel rail right"><h2>More from this edition</h2><div id="headlines"></div></aside>
+</div>
+<details><summary>About this edition</summary>This sample edition demonstrates the layout with selected reporting. The stories are not verified national rankings, and this preview does not refresh automatically.</details>
+</main>
+
+<script type="application/json" id="edition-data">@@STORIES@@</script>
+<script src="@@ROOT@@assets/home.js" defer></script>
+</body>
+</html>
