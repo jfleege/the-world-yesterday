@@ -16,3 +16,5 @@ Open http://localhost:8000. No API key, npm install, or external assets required
 Keep briefs in original English wording. Link to each source in its original language. Source fields include `label`, `url`, `language`, and optional verified `author` and `published`; omit missing credits instead of inventing them. Do not reproduce complete articles, translations, or photos without reuse rights.
 
 Test: `python3 -m unittest discover -s editorial` and `python3 -m unittest test_build`.
+
+The shared masthead uses a custom hand-lettered SVG. Story headings keep the site’s serif font.
