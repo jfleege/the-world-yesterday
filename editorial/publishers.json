@@ -1,0 +1,121 @@
+{
+  "AU": {
+    "timezone": "Australia/Sydney",
+    "feeds": [
+      {
+        "url": "https://www.abc.net.au/news/feed/45910/rss.xml",
+        "outlet": "ABC News",
+        "owner": "abc-au",
+        "hosts": [
+          "www.abc.net.au",
+          "abc.net.au"
+        ],
+        "scope": "mixed"
+      },
+      {
+        "url": "https://www.theguardian.com/australia-news/rss",
+        "outlet": "Guardian Australia",
+        "owner": "guardian",
+        "hosts": [
+          "www.theguardian.com"
+        ],
+        "scope": "domestic"
+      }
+    ]
+  },
+  "CA": {
+    "timezone": "America/Toronto",
+    "feeds": [
+      {
+        "url": "https://www.cbc.ca/webfeed/rss/rss-canada",
+        "outlet": "CBC News",
+        "owner": "cbc",
+        "hosts": [
+          "www.cbc.ca",
+          "cbc.ca"
+        ],
+        "scope": "domestic"
+      },
+      {
+        "url": "https://globalnews.ca/canada/feed/",
+        "outlet": "Global News",
+        "owner": "corus",
+        "hosts": [
+          "globalnews.ca"
+        ],
+        "scope": "domestic"
+      }
+    ]
+  },
+  "GB": {
+    "timezone": "Europe/London",
+    "feeds": [
+      {
+        "url": "https://feeds.bbci.co.uk/news/uk/rss.xml",
+        "outlet": "BBC News",
+        "owner": "bbc",
+        "hosts": [
+          "www.bbc.co.uk",
+          "www.bbc.com",
+          "bbc.co.uk",
+          "bbc.com"
+        ],
+        "scope": "domestic"
+      },
+      {
+        "url": "https://www.theguardian.com/uk-news/rss",
+        "outlet": "The Guardian",
+        "owner": "guardian",
+        "hosts": [
+          "www.theguardian.com"
+        ],
+        "scope": "domestic"
+      }
+    ]
+  },
+  "IE": {
+    "timezone": "Europe/Dublin",
+    "feeds": [
+      {
+        "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
+        "outlet": "RT\u00c9 News",
+        "owner": "rte",
+        "hosts": [
+          "www.rte.ie",
+          "rte.ie"
+        ],
+        "scope": "domestic"
+      }
+    ]
+  },
+  "NZ": {
+    "timezone": "Pacific/Auckland",
+    "feeds": [
+      {
+        "url": "https://www.rnz.co.nz/rss/national.xml",
+        "outlet": "RNZ",
+        "owner": "rnz",
+        "hosts": [
+          "www.rnz.co.nz",
+          "rnz.co.nz"
+        ],
+        "scope": "domestic"
+      }
+    ]
+  },
+  "US": {
+    "timezone": "America/New_York",
+    "feeds": [
+      {
+        "url": "https://feeds.npr.org/1003/rss.xml",
+        "outlet": "NPR",
+        "owner": "npr",
+        "hosts": [
+          "www.npr.org",
+          "npr.org"
+        ],
+        "scope": "domestic"
+      }
+    ]
+  }
+}

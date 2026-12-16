@@ -1,0 +1,20 @@
+name: Daily publisher link review
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '20 12 * * *'
+permissions:
+  contents: read
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m unittest discover -s editorial
+      - run: python3 editorial/collect_daily.py --output review/daily-candidates.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: daily-publisher-links
+          path: review/daily-candidates.json
+          if-no-files-found: error

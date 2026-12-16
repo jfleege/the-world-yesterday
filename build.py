@@ -50,9 +50,9 @@ def translation_credit(translation, primary):
             f'<a href="{evidence}">Reuse source</a>.')
 
 
-def story_content(story, primary):
+def story_content(story, primary, sample=True):
     if "translation" not in story:
-        return ("Sample English brief", "Read the brief",
+        return ("Sample English brief" if sample else "English brief", "Read the brief",
                 [story["brief"], *story.get("context", [])],
                 "This English brief summarizes reporting from the sources below. It is not a full translation of the original article.")
     translation = story["translation"]
@@ -62,10 +62,11 @@ def story_content(story, primary):
     return ("Full English translation", "Read the translation", paras, translation_credit(translation, primary))
 
 
-def build(output: Path) -> None:
-    edition = json.loads((ROOT / "content/sample-edition.json").read_text())
+def build(output: Path, edition_path: Path = ROOT / "content/sample-edition.json") -> None:
+    edition = json.loads(edition_path.read_text())
     stamp = date.fromisoformat(edition["date"])
     stories = edition["stories"]
+    sample = edition.get("sample", True)
     countries = json.loads((ROOT / "content/countries.json").read_text())
     by_code = {country["code"]: country for country in countries}
     if len(by_code) != len(countries):
@@ -96,7 +97,7 @@ def build(output: Path) -> None:
                   if primary.get("author") else f'Original source: {primary["label"]}')
         if primary.get("published"):
             byline += f' · {primary["published"]}'
-        mode, action, paragraphs, acknowledgement = story_content(story, primary)
+        mode, action, paragraphs, acknowledgement = story_content(story, primary, sample)
         story["action"] = action
         body = "".join(f"<p>{escape(p)}</p>" for p in paragraphs)
         files[story["href"]] = render(brief, **common, ROOT="../../", BYLINE=escape(byline),
@@ -108,7 +109,7 @@ def build(output: Path) -> None:
     cards = [{key: story[key] for key in ("code", "country", "region", "topic", "title", "brief", "href", "action")}
              for story in stories]
     payload = json.dumps(cards, ensure_ascii=False).replace("<", "\\u003c")
-    files["index.html"] = render((ROOT / "templates/home.html").read_text(), **common, ROOT="", STORIES=payload, COUNTRIES=json.dumps(countries, ensure_ascii=False).replace("<", "\\u003c"))
+    files["index.html"] = render((ROOT / "templates/home.html").read_text(), **common, ROOT="", STORIES=payload, EDITION_NOTE=("This sample edition illustrates the layout. These stories are not verified national rankings." if sample else "This edition features selected stories from monitored local publishers, not a ranking of national readership."), COUNTRIES=json.dumps(countries, ensure_ascii=False).replace("<", "\\u003c"))
     for name, html in files.items():
         path = output / name
         path.parent.mkdir(parents=True, exist_ok=True)
@@ -121,4 +122,6 @@ def build(output: Path) -> None:
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--pages", action="store_true", help="Generate pages in the repository root for GitHub Pages")
-    build(ROOT if parser.parse_args().pages else ROOT / "dist")
+    parser.add_argument("--edition", type=Path, default=ROOT / "content/sample-edition.json")
+    args = parser.parse_args()
+    build(ROOT if args.pages else ROOT / "dist", args.edition)
