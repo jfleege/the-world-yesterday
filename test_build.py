@@ -4,7 +4,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest import TestCase
 
-from build import build, story_content
+from build import build, story_content, render_body
 
 
 class BuildTests(TestCase):
@@ -59,3 +59,13 @@ class BuildTests(TestCase):
         article["reuse"] = "unknown"
         with self.assertRaises(ValueError):
             story_content({"full_english": article}, primary)
+
+    def test_original_links_render_without_allowing_raw_html(self):
+        text = "Learn more <here>"
+        result = render_body([text], [dict(paragraph=0,start=6,end=10,url="https://example.org/a?b=1&c=2")])
+        self.assertIn('href="https://example.org/a?b=1&amp;c=2">more</a>', result)
+        self.assertIn('&lt;here&gt;', result)
+        with self.assertRaises(ValueError):
+            render_body([text], [dict(paragraph=0,start=6,end=10,url="javascript:alert(1)")])
+        with self.assertRaises(ValueError):
+            render_body([text], [dict(paragraph=1,start=6,end=10,url="https://example.org")])

@@ -61,5 +61,167 @@
     "domestic_verified": true,
     "complete_text_verified": true,
     "conditions_met": true
+  },
+  "AU": {
+    "source_url": "https://www.abs.gov.au/media-centre/media-releases/unemployment-rate-falls-48",
+    "rights_url": "https://www.abs.gov.au/website-privacy-copyright-and-disclaimer",
+    "permission": "copy",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "GB": {
+    "source_url": "https://www.gov.uk/government/news/pm-announces-60bn-fund-for-biggest-council-house-building-revolution-in-40-years-17-december-2026",
+    "rights_url": "https://www.gov.uk/help/terms-conditions",
+    "permission": "copy",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "ZA": {
+    "source_url": "https://www.sanews.gov.za/south-africa/nsfas-proposes-changes-student-allowances-and-accommodation-funding",
+    "rights_url": "https://www.sanews.gov.za/content/sa-news",
+    "permission": "copy",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "EC": {
+    "source_url": "https://news.mongabay.com/2026/12/why-some-indigenous-people-voted-to-keep-oil-flowing-in-ecuadors-yasuni/",
+    "rights_url": "https://news.mongabay.com/copyright/creative-commons/",
+    "permission": "copy",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "BR": {
+    "source_url": "https://agenciabrasil.ebc.com.br/en/justica/noticia/2026-12/brazils-top-court-upholds-law-may-cut-2023-coup-sentences",
+    "rights_url": "https://agenciabrasil.ebc.com.br/sobre",
+    "permission": "copy",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "CA": {
+    "source_url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261217/dq261217f-eng.htm",
+    "rights_url": "https://www.statcan.gc.ca/en/terms-conditions/open-licence",
+    "permission": "copy",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "HR": {
+    "source_url": "https://podaci.dzs.hr/2026/en/121190",
+    "rights_url": "https://dzs.gov.hr/terms-of-use/805",
+    "permission": "copy",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "US": {
+    "source_url": "https://www.census.gov/library/stories/2026/12/whats-driving-population.html",
+    "rights_url": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title17-section105&num=0&edition=prelim",
+    "permission": "copy",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "AR": {
+    "source_url": "https://www.argentina.gob.ar/noticias/ya-esta-habilitado-el-pago-del-boleto-de-tren-en-las-7-lineas-de-amba-con-todos-los-medios",
+    "rights_url": "https://www.argentina.gob.ar/terminos-y-condiciones",
+    "permission": "translate",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "MX": {
+    "source_url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/pibmed/MEI2025_CP.pdf",
+    "rights_url": "https://www.inegi.org.mx/contenidos/inegi/doc/terminos_info.pdf",
+    "permission": "translate",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "IN": {
+    "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350930",
+    "rights_url": "https://www.pib.gov.in/content/3604_2_CopyrightPolicy.aspx?lang=1&reg=3",
+    "permission": "copy",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "NO": {
+    "source_url": "https://www.ssb.no/arbeid-og-lonn/lonn-og-arbeidskraftkostnader/artikler/lonnsgapet-mellom-kvinner-og-menn",
+    "rights_url": "https://www.ssb.no/en/diverse/lisens",
+    "permission": "translate",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "CO": {
+    "source_url": "https://www.dane.gov.co/files/operaciones/SIPSA/bol-SIPSADiario-17dic2026.pdf",
+    "rights_url": "https://www.dane.gov.co/index.php/terminos-y-condiciones",
+    "permission": "translate",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "IE": {
+    "source_url": "https://www.cso.ie/en/releasesandpublications/ep/p-spt/statisticsofporttrafficquarter32026/",
+    "rights_url": "https://www.cso.ie/en/aboutus/whoweare/copyrightpolicy/",
+    "permission": "copy",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "IS": {
+    "source_url": "https://www.statice.is/publications/news-archive/national-accounts/quarterly-non-financial-accounts-for-the-household-sector-3rd-quarter-2026/",
+    "rights_url": "https://statice.is/publications/open-data-access/",
+    "permission": "copy",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "SI": {
+    "source_url": "https://www.stat.si/StatWeb/en/News/Index/14819",
+    "rights_url": "https://www.stat.si/StatWeb/En/StaticPages/Index/Copyright",
+    "permission": "copy",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "GR": {
+    "source_url": "https://www.statistics.gr/documents/20181/96ee59d5-1b96-2c1a-3117-2f1fca04ba16",
+    "rights_url": "https://www.statistics.gr/documents/20181/1412250/Copyright_Reuse_Policy_EN.pdf",
+    "permission": "copy",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "KR": {
+    "source_url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978218",
+    "rights_url": "https://www.kogl.or.kr/info/license.do",
+    "permission": "translate",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
   }
 }

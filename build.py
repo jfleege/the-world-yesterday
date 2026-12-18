@@ -19,6 +19,20 @@ REUSE = {
     "ETALAB-2.0": "https://www.etalab.gouv.fr/licence-ouverte-open-licence",
     "PDL-1.0-JP": "https://www.digital.go.jp/en/resources/open_data/public_data_license_v1.0",
     "TW-MOI-OPEN": "https://www.moi.gov.tw/cp.aspx?n=10954",
+    "OGL-3.0": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+    "CC-BY-ND-4.0": "https://creativecommons.org/licenses/by-nd/4.0/",
+    "CC-BY-NC-ND-4.0": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "SANEWS-PERMISSION": "https://www.sanews.gov.za/content/sa-news",
+    "SURS-TERMS": "https://www.stat.si/StatWeb/En/StaticPages/Index/Copyright",
+    "ELSTAT-TERMS": "https://www.statistics.gr/documents/20181/1412250/Copyright_Reuse_Policy_EN.pdf",
+    "INEGI-TERMS": "https://www.inegi.org.mx/contenidos/inegi/doc/terminos_info.pdf",
+    "DANE-TERMS": "https://www.dane.gov.co/index.php/terminos-y-condiciones",
+    "PIB-TERMS": "https://www.pib.gov.in/content/3604_2_CopyrightPolicy.aspx?lang=1&reg=3",
+    "DZS-TERMS": "https://dzs.gov.hr/terms-of-use/805",
+    "KOGL-TYPE-1": "https://www.kogl.or.kr/info/license.do?lCode=1",
+    "STATCAN-OPEN": "https://www.statcan.gc.ca/en/terms-conditions/open-licence",
+    "US-CENSUS-PUBLIC-DOMAIN": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title17-section105",
+    "AGENCIA-BRASIL-TERMS": "https://agenciabrasil.ebc.com.br/sobre",
     "DESTATIS-TERMS": "https://www.destatis.de/EN/Service/Legal-Notice/CopyrightGeneral.html",
 }
 
@@ -42,7 +56,7 @@ def translation_credit(translation, primary):
     translator = required_text(translation, "translator")
     kind = required_text(translation, "reuse")
     evidence = https_link(required_text(translation, "evidence_url"))
-    if kind not in REUSE and kind != "permission":
+    if (kind not in REUSE and kind != "permission") or "-ND-" in kind:
         raise ValueError("Full translations require adaptation-compatible rights or permission")
     reuse = ('Republished in translation with permission.' if kind == "permission" else
              f'Original text: <a rel="license" href="{REUSE[kind]}">{kind}</a>.')
@@ -85,6 +99,32 @@ def story_content(story, primary, sample=True):
     return ("Full English translation", "Read the translation", paras, translation_credit(translation, primary))
 
 
+def render_body(paragraphs, links):
+    """Render approved text with original links, never publisher HTML."""
+    if not isinstance(links, list):
+        raise ValueError("Article links must be a list")
+    by_paragraph = {}
+    for link in links:
+        index, start, end = [link[k] for k in ("paragraph", "start", "end")]
+        if (not all(type(x) is int for x in (index, start, end))
+            or not (0 <= index < len(paragraphs))
+            or not (0 <= start < end <= len(paragraphs[index]))):
+            raise ValueError("Invalid article link span")
+        by_paragraph.setdefault(index, []).append((start, end, https_link(link["url"])))
+    output = []
+    for i, para in enumerate(paragraphs):
+        pointer = 0
+        parts = []
+        for start, end, url in sorted(by_paragraph.get(i, [])):
+            if start < pointer:
+                raise ValueError("Overlapping article link spans")
+            parts.extend((escape(para[pointer:start]), f'<a href="{url}">{escape(para[start:end])}</a>'))
+            pointer = end
+        parts.append(escape(para[pointer:]))
+        output.append("<p>" + "".join(parts) + "</p>")
+    return "".join(output)
+
+
 def build(output: Path, edition_path: Path = ROOT / "content/sample-edition.json") -> None:
     edition = json.loads(edition_path.read_text())
     stamp = date.fromisoformat(edition["date"])
@@ -116,7 +156,7 @@ def build(output: Path, edition_path: Path = ROOT / "content/sample-edition.json
             source_url = https_link(source["url"])
             label = " · ".join(source[k] for k in ("label", "author", "published", "language") if source.get(k))
             credits.append(f'<li>{escape(label)}<br><a href="{source_url}">Read the original ↗</a></li>')
-        byline = (f'Original reporting by {primary["author"]} for {primary["label"]}'
+        byline = (f'By {primary["author"]} · {primary["label"]}'
                   if primary.get("author") else f'Original source: {primary["label"]}')
         if primary.get("published"):
             byline += f' · {primary["published"]}'
@@ -124,9 +164,11 @@ def build(output: Path, edition_path: Path = ROOT / "content/sample-edition.json
         story["action"] = action
         story["paragraphs"] = paragraphs
         story["credit_text"] = (f'{mode} · {primary["label"]} · {primary.get("published", stamp.isoformat())}')
-        body = "".join(f"<p>{escape(p)}</p>" for p in paragraphs)
+        english = story.get("full_english", {})
+        body = render_body(paragraphs, english.get("links", []))
+        canonical = f'<link rel="canonical" href="{https_link(primary["url"])}">' if english.get("canonical_source") else ""
         files[story["href"]] = render(brief, **common, ROOT="../../", BYLINE=escape(byline),
-                                      BODY=body, SOURCES="".join(credits), MODE=mode,
+                                      BODY=body, CANONICAL=canonical, SOURCES="".join(credits), MODE=mode,
                                       ACKNOWLEDGEMENT=acknowledgement, **{
                                           key.upper(): escape(story[key]) for key in ("title", "country", "region", "topic")
                                       })
