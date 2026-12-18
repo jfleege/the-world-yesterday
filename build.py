@@ -13,6 +13,26 @@ ROOT = Path(__file__).resolve().parent
 
 
 REUSE = {
+    "APO-PRESS-RELEASE": "https://www.africa-newsroom.com/africarc?type=e",
+    "APO-RELEASE-TERMS": "https://www.africa-newsroom.com/africarc?type=r",
+    "AZ-OFFICIAL-TEXT": "https://copat.gov.az/docs/Qanunvericilik/Qanunlar/English/Law-Copyright%20and%20related%20rights.pdf?_t=1539265273#page=9",
+    "CC-BY-2.0": "https://creativecommons.org/licenses/by/2.0/",
+    "CC-BY-3.0": "https://creativecommons.org/licenses/by/3.0/",
+    "CC-BY-NC-ND-3.0-US": "https://creativecommons.org/licenses/by-nc-nd/3.0/us/",
+    "CN-OFFICIAL-TEXT": "https://www.ncac.gov.cn/xxfb/flfg/flfg_532/202103/t20210309_50530.html",
+    "GEOSTAT-TERMS": "https://www.geostat.ge/index.php/en/page/monacemta-gamoyenebis-pirobebi",
+    "GOV-PL-OFFICIAL-MATERIALS": "https://www.gov.pl/web/gov/prawa-autorskie",
+    "KG-NIA-TERMS": "https://invest.gov.kg/en/terms",
+    "MV-PRESIDENCY-PD": "https://presidency.gov.mv/Home/CopyrightPolicy/",
+    "NSO-MALTA-TERMS": "https://nso.gov.mt/access-and-re-use-of-data/",
+    "PH-GOV-NONCOMMERCIAL": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/4371",
+    "SERVINDI-BY-NC-SA": "https://www.servindi.org/institucional",
+    "STATISTICS-DENMARK-TERMS": "https://www.dst.dk/en/presse/kildeangivelse",
+    "STATISTIK-AUSTRIA-TERMS": "https://www.statistik.at/fileadmin/announcement/2026/12/20261217VPINovember2026EN.pdf",
+    "TH-OFFICIAL-TEXT": "https://www.wipo.int/wipolex/en/legislation/details/3801",
+    "TONGA-OFFICIAL-TEXT": "https://www.wipo.int/wipolex/en/legislation/details/21343",
+    "US-GOV-PUBLIC-DOMAIN": "https://www.law.cornell.edu/uscode/text/17/105",
+    "UZ-REPUBLISH-TERMS": "https://republish.uz/en/obshestvo/news-56406/",
     "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/",
     "CC-BY-SA-4.0": "https://creativecommons.org/licenses/by-sa/4.0/",
     "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -60,7 +80,7 @@ def translation_credit(translation, primary):
         raise ValueError("Full translations require adaptation-compatible rights or permission")
     reuse = ('Republished in translation with permission.' if kind == "permission" else
              f'Original text: <a rel="license" href="{REUSE[kind]}">{kind}</a>.')
-    if kind == "CC-BY-SA-4.0":
+    if kind in {"CC-BY-SA-4.0", "SERVINDI-BY-NC-SA"}:
         reuse += f' English translation: <a rel="license" href="{REUSE[kind]}">{kind}</a>.'
     return (f'Translated into English by {escape(translator)} from '
             f'<cite>{escape(title)}</cite> ({escape(language)}), by {escape(author)} '
@@ -164,8 +184,14 @@ def build(output: Path, edition_path: Path = ROOT / "content/sample-edition.json
         story["action"] = action
         story["paragraphs"] = paragraphs
         story["credit_text"] = (f'{mode} · {primary["label"]} · {primary.get("published", stamp.isoformat())}')
-        english = story.get("full_english", {})
-        body = render_body(paragraphs, english.get("links", []))
+        english = story.get("full_english") or story.get("translation") or {}
+        story["links"] = english.get("links", [])
+        story["author"] = primary.get("author") or primary["label"]
+        story["source_url"] = primary["url"]
+        story["rights_url"] = english.get("evidence_url")
+        story["reuse_code"] = english.get("reuse")
+        story["rights_note"] = english.get("presentation_note")
+        body = render_body(paragraphs, story["links"])
         canonical = f'<link rel="canonical" href="{https_link(primary["url"])}">' if english.get("canonical_source") else ""
         files[story["href"]] = render(brief, **common, ROOT="../../", BYLINE=escape(byline),
                                       BODY=body, CANONICAL=canonical, SOURCES="".join(credits), MODE=mode,
@@ -173,7 +199,7 @@ def build(output: Path, edition_path: Path = ROOT / "content/sample-edition.json
                                           key.upper(): escape(story[key]) for key in ("title", "country", "region", "topic")
                                       })
     # Escape '<' so text cannot close the JSON script element.
-    cards = [{key: story[key] for key in ("code", "country", "region", "topic", "title", "brief", "href", "action", "paragraphs", "credit_text")}
+    cards = [{key: story[key] for key in ("code", "country", "region", "topic", "title", "brief", "href", "action", "paragraphs", "credit_text", "links", "author", "source_url", "rights_url", "reuse_code", "rights_note")}
              for story in stories if story["paragraphs"]]
     payload = json.dumps(cards, ensure_ascii=False).replace("<", "\\u003c")
     files["index.html"] = render((ROOT / "templates/home.html").read_text(), **common, ROOT="", STORIES=payload, EDITION_NOTE=("This preview demonstrates full-text reading with cleared sources; it is not a national readership ranking." if sample else "This edition shows only full English texts cleared for reuse, not a ranking of national readership."), COUNTRIES=json.dumps(countries, ensure_ascii=False).replace("<", "\\u003c"))

@@ -223,5 +223,329 @@
     "domestic_verified": true,
     "complete_text_verified": true,
     "conditions_met": true
+  },
+  "AT": {
+    "source_url": "https://www.statistik.at/fileadmin/announcement/2026/12/20261217VPINovember2026EN.pdf",
+    "rights_url": "https://www.statistik.at/fileadmin/announcement/2026/12/20261217VPINovember2026EN.pdf",
+    "permission": "copy",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "AZ": {
+    "source_url": "https://www.nk.gov.az/az/senedler/qerarlar/azerbaycan-dovlet-su-ehtiyatlari-agentliyinin-tabe-9955",
+    "rights_url": "https://copat.gov.az/docs/Qanunvericilik/Qanunlar/English/Law-Copyright%20and%20related%20rights.pdf?_t=1539265273#page=9",
+    "permission": "translate",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "CD": {
+    "source_url": "https://www.scidev.net/global/ebola/news/ebola-fears-drive-drc-patients-away-from-hospitals/",
+    "rights_url": "https://www.scidev.net/global/media/#Using%20SciDev.Net%20material",
+    "permission": "copy",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "CN": {
+    "source_url": "https://www.nia.gov.cn/n794014/n1050181/n1050489/c1832135/content.html",
+    "rights_url": "https://www.ncac.gov.cn/xxfb/flfg/flfg_532/202103/t20210309_50530.html",
+    "permission": "translate",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "DK": {
+    "source_url": "https://www.dst.dk/da/Statistik/udgivelser/NytHtml?cid=54154",
+    "rights_url": "https://www.dst.dk/en/presse/kildeangivelse",
+    "permission": "translate",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "DZ": {
+    "source_url": "https://www.africa-newsroom.com/press/united-states-us-embassy-supports-algerian-filmmakers-in-reaching-international-markets",
+    "rights_url": "https://www.africa-newsroom.com/press/united-states-us-embassy-supports-algerian-filmmakers-in-reaching-international-markets",
+    "permission": "copy",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "ES": {
+    "source_url": "https://www.ine.es/dyngs/Prensa/en/ICN1026.htm",
+    "rights_url": "https://www.ine.es/dyngs/AYU/en/index.htm?cid=125",
+    "permission": "copy",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "ET": {
+    "source_url": "https://et.usembassy.gov/u-s-ambassador-ervin-j-massinga-concludes-multi-day-visit-to-tigray/",
+    "rights_url": "https://www.law.cornell.edu/uscode/text/17/105",
+    "permission": "copy",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "FI": {
+    "source_url": "https://stat.fi/en/publication/cmfkx7zbokzcl07uld97sjf5m",
+    "rights_url": "https://stat.fi/en/about-us/get-to-know-statistics-finland/legislation/terms-of-use",
+    "permission": "copy",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "GE": {
+    "source_url": "https://www.geostat.ge/index.php/en/single-news/3932/geostat-welcomed-students-from-grigol-robakidze-university",
+    "rights_url": "https://www.geostat.ge/index.php/en/page/monacemta-gamoyenebis-pirobebi",
+    "permission": "copy",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "GH": {
+    "source_url": "https://www.africa-newsroom.com/press/united-states-us-scientific-experts-visit-ghana-to-advance-water-security-cooperation",
+    "rights_url": "https://www.africa-newsroom.com/press/united-states-us-scientific-experts-visit-ghana-to-advance-water-security-cooperation",
+    "permission": "copy",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "HU": {
+    "source_url": "https://www.ksh.hu/s/en/publications/housing-prices-housing-price-index-q2-2026/index.html",
+    "rights_url": "https://www.ksh.hu/copyright_hungarian_central_statistical_office?lang=hu",
+    "permission": "copy",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "IT": {
+    "source_url": "https://www.istat.it/comunicato-stampa/prezzi-delle-abitazioni-dati-provvisori-iii-trimestre-2026/",
+    "rights_url": "https://www.istat.it/en/data/open-data/",
+    "permission": "translate",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "KG": {
+    "source_url": "https://invest.gov.kg/en/news/21236",
+    "rights_url": "https://invest.gov.kg/en/terms",
+    "permission": "copy",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "KZ": {
+    "source_url": "https://stat.gov.kz/ru/news/kolichestvo-sdelok-kupli-prodazhi-zhilya-uvelichilos-na-9-5-/",
+    "rights_url": "https://stat.gov.kz/en/description/",
+    "permission": "translate",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "LS": {
+    "source_url": "https://www.africa-newsroom.com/press/lesotho-government-remains-committed-to-its-mandate-of-expanding-renewable-electrification-to-people-in-remote-areas-far-from-the-national-grid-to-improve-their-lives",
+    "rights_url": "https://www.africa-newsroom.com/press/lesotho-government-remains-committed-to-its-mandate-of-expanding-renewable-electrification-to-people-in-remote-areas-far-from-the-national-grid-to-improve-their-lives",
+    "permission": "copy",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "LY": {
+    "source_url": "https://www.scidev.net/global/story-of-impact/scidev-net-podcast-sparks-regional-interest-in-libyas-pasture-restoration/",
+    "rights_url": "https://www.scidev.net/global/media/#Using%20SciDev.Net%20material",
+    "permission": "copy",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "ME": {
+    "source_url": "https://monstat.org/eng/novosti.php?id=4478",
+    "rights_url": "https://monstat.org/eng/page.php?id=2242&pageid=1",
+    "permission": "copy",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "MT": {
+    "source_url": "https://nso.gov.mt/harmonised-index-of-consumer-prices-hicp-november-2026/",
+    "rights_url": "https://nso.gov.mt/access-and-re-use-of-data/",
+    "permission": "copy",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "MV": {
+    "source_url": "https://presidency.gov.mv/Press/Article/37971",
+    "rights_url": "https://presidency.gov.mv/Home/CopyrightPolicy/",
+    "permission": "copy",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "MY": {
+    "source_url": "https://news.mongabay.com/2026/12/in-logged-forests-leaving-nature-alone-may-be-better-for-the-birds-borneo-study-shows/",
+    "rights_url": "https://news.mongabay.com/copyright/creative-commons/",
+    "permission": "copy",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "NG": {
+    "source_url": "https://news.mongabay.com/2026/12/a-young-activist-from-nigeria-brings-the-hidden-toll-of-oil-pollution-to-light/",
+    "rights_url": "https://news.mongabay.com/copyright/creative-commons/",
+    "permission": "copy",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "PE": {
+    "source_url": "https://www.servindi.org/seccion-derechos-humanos-actualidad-noticias/17/12/2026/aidesep-servidumbre-forzosa-entrana-despojo",
+    "rights_url": "https://www.servindi.org/seccion-derechos-humanos-actualidad-noticias/17/12/2026/aidesep-servidumbre-forzosa-entrana-despojo",
+    "permission": "translate",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "PH": {
+    "source_url": "https://www.da.gov.ph/nfa-adds-20-trucks-to-boost-palay-procurement-and-rice-buffer/",
+    "rights_url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/4371",
+    "permission": "copy",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "PL": {
+    "source_url": "https://www.gov.pl/web/zdrowie/500-mln-zl-na-inwestycje-po-powodzi-fundusz-medyczny-wesprze-dzialania-w-nysie-i-brzegu",
+    "rights_url": "https://www.gov.pl/web/gov/prawa-autorskie",
+    "permission": "translate",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "PT": {
+    "source_url": "https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/portugal-sets-out-strengthen-its-research-and-technology-infrastructures-2026-12-17_en",
+    "rights_url": "https://commission.europa.eu/legal-notice_en",
+    "permission": "copy",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "SC": {
+    "source_url": "https://www.africa-newsroom.com/press/seychelles-president-meets-seychellois-professional-boxer-mervin-evenor-to-discuss-development-of-local-boxing?lang=en",
+    "rights_url": "https://www.africa-newsroom.com/africarc?type=e",
+    "permission": "copy",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "SS": {
+    "source_url": "https://www.africa-newsroom.com/press/united-nations-mission-in-south-sudan-unmiss-supports-efforts-to-strengthen-early-warning-systems-to-improve-civilian-protection-in-abiemnhom?lang=en",
+    "rights_url": "https://www.africa-newsroom.com/africarc?type=e",
+    "permission": "copy",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "SZ": {
+    "source_url": "https://www.africanews.it/english/united-states-u-s-embassy-and-eswatini-renew-15-year-partnership-to-operate-american-corners/",
+    "rights_url": "https://www.africa-newsroom.com/africarc?type=e",
+    "permission": "copy",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "TH": {
+    "source_url": "https://www.tmd.go.th/media/forecast/daily-forecast/2026-12-17_12_eng_1.pdf",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/3801",
+    "permission": "copy",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "TN": {
+    "source_url": "https://www.hrw.org/news/2026/12/17/tunisia-escalated-crackdown-in-media-freedom",
+    "rights_url": "https://www.hrw.org/permissions",
+    "permission": "copy",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "TO": {
+    "source_url": "https://reliefweb.int/report/tonga/tonga-government-gazette-renewal-declaration-state-emergency-thursday-17th-december",
+    "rights_url": "https://www.wipo.int/wipolex/en/legislation/details/21343",
+    "permission": "copy",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "UA": {
+    "source_url": "https://www.kmu.gov.ua/news/uriad-zatverdyv-novyi-mekhanizm-kariernoho-suprovodu-ta-pidtrymky-pratsevlashtuvannia",
+    "rights_url": "https://creativecommons.org/licenses/by/4.0/",
+    "permission": "translate",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "UG": {
+    "source_url": "https://www.africa-newsroom.com/press/uganda-govt-moves-to-extend-support-to-community-primary-schools",
+    "rights_url": "https://www.africa-newsroom.com/press/uganda-govt-moves-to-extend-support-to-community-primary-schools",
+    "permission": "copy",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "UZ": {
+    "source_url": "https://republish.uz/en/obshestvo/news-56406/",
+    "rights_url": "https://republish.uz/en/obshestvo/news-56406/",
+    "permission": "copy",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "ZM": {
+    "source_url": "https://news.mongabay.com/2026/12/zambian-villagers-took-a-chinese-mining-company-to-court-a-campaign-of-intimidation-followed/",
+    "rights_url": "https://news.mongabay.com/copyright/creative-commons/",
+    "permission": "copy",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
   }
 }
