@@ -12,6 +12,38 @@ function art(s) {
  a.insertAdjacentHTML('beforeend','<svg viewBox="0 0 360 360" fill="none" aria-hidden="true"><circle cx="180" cy="180" r="158" stroke="currentColor"/><circle cx="180" cy="180" r="142" stroke="currentColor" opacity=".55"/><ellipse cx="180" cy="180" rx="94" ry="158" stroke="currentColor"/><ellipse cx="180" cy="180" rx="40" ry="158" stroke="currentColor"/><path d="M23 180h314M39 115h282M39 245h282M87 52h186M87 308h186" stroke="currentColor"/><circle cx="228" cy="115" r="7" fill="#f1dd94"/></svg>');
  a.append(E('strong',null,s.country));return a;
 }
+function readerBody(story) {
+ const byParagraph=new Map();
+ for(const link of story.links||[]){
+  if(!byParagraph.has(link.paragraph)) byParagraph.set(link.paragraph,[]);
+  byParagraph.get(link.paragraph).push(link);
+ }
+ return story.paragraphs.map((p,i)=>{
+  const paragraph=E('p');
+  const chars=Array.from(p);
+  const spans=(byParagraph.get(i)||[]).sort((a,b)=>a.start-b.start);
+  let offset=0;
+  for(const span of spans){
+   paragraph.append(chars.slice(offset,span.start).join(''));
+   const url=new URL(span.url);
+   if(url.protocol!=='https:'||url.username||url.password) throw new Error('Invalid article link');
+   const a=E('a',null,chars.slice(span.start,span.end).join(''));a.href=url.href;
+   paragraph.append(a);
+   offset=span.end;
+  }
+  paragraph.append(chars.slice(offset).join(''));
+  return paragraph;
+ });
+}
+function readerSources(story){
+ const sources=E('p','reader-credit',story.rights_note?story.rights_note+' ':'');
+ const original=E('a',null,'Original source ↗');original.href=story.source_url;sources.append(original);
+ if(story.rights_url){
+  sources.append(' · ');
+  const terms=E('a',null,story.reuse_code==='permission'?'Reuse terms':story.reuse_code);terms.href=story.rights_url;sources.append(terms);
+ }
+ return sources;
+}
 function render(){
  const q=searchKey($('q').value.trim());
  const available=directory.filter(s=>region==='World'||s.region===region);
@@ -36,7 +68,7 @@ function render(){
   copy.append(E('div','meta kicker','Coverage gap'),E('h1',null,country.country),E('p',null,'No full English article was cleared for this country in this edition. This doesn’t mean there was no local news.'));
   $('story').replaceChildren(art({...country,topic:'Coverage'}),copy);
  }else{
-  const copy=E('div','copy');copy.append(E('div','meta kicker',current.topic),E('h1',null,current.title),E('p','reader-credit',current.credit_text),...current.paragraphs.map(p=>E('p',null,p)));
+  const copy=E('div','copy');copy.append(E('div','meta kicker',current.topic),E('h1',null,current.title),E('p','reader-credit',`By ${current.author} · ${current.credit_text}`),...readerBody(current),readerSources(current));
   const link=E('a','brief-link','Article page and source credits');link.href=current.href;copy.append(link);
   $('story').replaceChildren(art(current),copy);
  }
