@@ -1,20 +1,42 @@
-name: Daily publisher link review
+name: Daily rights-first edition review
 on:
   workflow_dispatch:
+    inputs:
+      edition_date:
+        description: "Edition date (YYYY-MM-DD); blank uses yesterday UTC"
+        type: string
+  push:
+    branches: [main]
+    paths:
+      - 'content/editions/**'
+      - 'editorial/**'
+      - 'assets/**'
+      - 'templates/**'
+      - 'build.py'
+      - '.github/workflows/daily-source-review.yml'
   schedule:
     - cron: '20 12 * * *'
 permissions:
   contents: read
 jobs:
-  collect:
+  review:
     runs-on: ubuntu-latest
     timeout-minutes: 12
+    env:
+      EDITION_DATE: ${{ inputs.edition_date }}
     steps:
       - uses: actions/checkout@v4
-      - run: python3 -m unittest discover -s editorial
-      - run: python3 editorial/collect_daily.py --output review/daily-candidates.json
+      - run: python3 -m unittest discover && python3 -m unittest discover -s editorial
+      - name: Discover dated links and build reviewed stories
+        shell: bash
+        run: |
+          set -eu
+          day="${EDITION_DATE:-$(date -u -d yesterday +%F)}"
+          [[ "$day" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]
+          python3 editorial/collect_daily.py --edition-date "$day" --output run/daily-candidates.json
+          python3 editorial/edition_review.py --date "$day" --discovery run/daily-candidates.json --report run/edition-status.json --preview run/reader
       - uses: actions/upload-artifact@v4
         with:
-          name: daily-publisher-links
-          path: review/daily-candidates.json
+          name: rights-first-edition-review
+          path: run/
           if-no-files-found: error

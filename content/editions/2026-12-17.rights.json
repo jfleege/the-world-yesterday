@@ -1,0 +1,65 @@
+{
+  "NL": {
+    "source_url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/17/minister-van-den-brink-past-nederlandse-wetgeving-aan-voor-meer-terugkeer",
+    "rights_url": "https://www.rijksoverheid.nl/service/copyright",
+    "permission": "translate",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "DE": {
+    "source_url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_445_216.html",
+    "rights_url": "https://www.destatis.de/EN/Service/Legal-Notice/CopyrightGeneral.html",
+    "permission": "translate",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "TW": {
+    "source_url": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=343996",
+    "rights_url": "https://www.moi.gov.tw/cp.aspx?n=10954",
+    "permission": "translate",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "JP": {
+    "source_url": "https://www.mhlw.go.jp/stf/newpage_78081.html",
+    "rights_url": "https://www.mhlw.go.jp/chosakuken/",
+    "permission": "translate",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "NZ": {
+    "source_url": "https://www.stats.govt.nz/news/gdp-increases-0-3-percent-in-the-september-2026-quarter/",
+    "rights_url": "https://www.stats.govt.nz/about-us/copyright/",
+    "permission": "copy",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "FR": {
+    "source_url": "https://www.insee.fr/en/statistiques/9208719",
+    "rights_url": "https://www.insee.fr/fr/information/2008466?page=copyright.htm",
+    "permission": "copy",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "SE": {
+    "source_url": "https://www.scb.se/en/finding-statistics/statistics-by-subject-area/national-accounts/financial-accounts/financial-accounts-quarterly-and-annual/pong/statistical-news/financial-accounts-third-quarter-2026/",
+    "rights_url": "https://www.scb.se/om-scb/om-scb.se-och-anvandningsvillkor/",
+    "permission": "copy",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  }
+}

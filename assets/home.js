@@ -19,10 +19,10 @@ function render(){
  const visible=available.filter(s=>(!$('with-briefs').checked||byCode.has(s.code))&&[s.country,s.code,...(s.aliases||[])].some(name=>searchKey(name).includes(q)));
  if(!visible.some(s=>s.code===active)) active=availableStories.find(s=>visible.some(c=>c.code===s.code))?.code??visible[0]?.code;
  for(const b of $('regions').children)b.setAttribute('aria-pressed',b.textContent===region);
- $('coverage').textContent=`${availableStories.length} of ${available.length} with briefs`;
+ $('coverage').textContent=`${availableStories.length} of ${available.length} with a cleared English article`;
  $('countries').replaceChildren(...visible.map(s=>{
   const b=E('button','row',flag(s.code)+'  '+s.country);
-  if(byCode.has(s.code)) b.append(E('small','has-brief','Brief available'));
+  if(byCode.has(s.code)) b.append(E('small','has-brief','Full article available'));
   b.setAttribute('aria-current',s.code===active);
   b.onclick=()=>{active=s.code;render();$('countries').querySelector('[aria-current=true]')?.focus()};
   return b
@@ -33,15 +33,15 @@ function render(){
   $('story').replaceChildren(E('p','empty','No countries match those filters.'));
  }else if(!current){
   const copy=E('div','copy');
-  copy.append(E('div','meta kicker','Coverage gap'),E('h1',null,country.country),E('p',null,'No brief is available for this country in this edition. This doesn’t mean there was no local news.'));
+  copy.append(E('div','meta kicker','Coverage gap'),E('h1',null,country.country),E('p',null,'No full English article was cleared for this country in this edition. This doesn’t mean there was no local news.'));
   $('story').replaceChildren(art({...country,topic:'Coverage'}),copy);
  }else{
-  const copy=E('div','copy');copy.append(E('div','meta kicker',current.topic),E('h1',null,current.title),E('p',null,current.brief));
-  const link=E('a','brief-link',current.action);link.href=current.href;copy.append(link);
+  const copy=E('div','copy');copy.append(E('div','meta kicker',current.topic),E('h1',null,current.title),E('p','reader-credit',current.credit_text),...current.paragraphs.map(p=>E('p',null,p)));
+  const link=E('a','brief-link','Article page and source credits');link.href=current.href;copy.append(link);
   $('story').replaceChildren(art(current),copy);
  }
  const rest=availableStories.filter(s=>s.code!==active);
- $('headlines').replaceChildren(...(rest.length?rest.map(s=>{const b=E('button','row');b.append(E('small',null,s.country),E('span',null,s.title));b.onclick=()=>{$('q').value='';active=s.code;render();const h=$('story').querySelector('h1');h.tabIndex=-1;h.focus();};return b}):[E('p',null,availableStories.length?'One brief in this region.':'No briefs in this region yet.')]));
+ $('headlines').replaceChildren(...(rest.length?rest.map(s=>{const b=E('button','row');b.append(E('small',null,s.country),E('span',null,s.title),E('span','rail-summary',s.brief));b.onclick=()=>{$('q').value='';active=s.code;render();const h=$('story').querySelector('h1');h.tabIndex=-1;h.focus();};return b}):[E('p',null,availableStories.length?'One cleared article in this region.':'No cleared English articles in this region yet.')]));
 }
 for(const r of regions){const b=E('button',null,r);b.onclick=()=>{region=r;$('q').value='';render()};$('regions').append(b)}
 $('q').oninput=render;

@@ -1,0 +1,65 @@
+{
+  "NL": {
+    "source_url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/16/staatssecretaris-aerdts-start-onderzoek-naar-risicos-ai-speelgoed-voor-kinderen",
+    "rights_url": "https://www.rijksoverheid.nl/service/copyright",
+    "permission": "translate",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "NZ": {
+    "source_url": "https://www.stats.govt.nz/news/current-account-deficit-4-5-billion-in-the-september-2026-quarter/",
+    "rights_url": "https://www.stats.govt.nz/about-us/copyright/",
+    "permission": "copy",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "FR": {
+    "source_url": "https://www.insee.fr/fr/statistiques/9192818",
+    "rights_url": "https://www.insee.fr/fr/information/2008466?page=copyright.htm",
+    "permission": "translate",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "JP": {
+    "source_url": "https://www.mhlw.go.jp/stf/newpage_77975.html",
+    "rights_url": "https://www.mhlw.go.jp/chosakuken/",
+    "permission": "translate",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "TW": {
+    "source_url": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=343958&sms=9009",
+    "rights_url": "https://www.moi.gov.tw/cp.aspx?n=10954",
+    "permission": "translate",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "DE": {
+    "source_url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_438_621.html",
+    "rights_url": "https://www.destatis.de/EN/Service/Legal-Notice/CopyrightGeneral.html",
+    "permission": "translate",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  },
+  "SE": {
+    "source_url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/hushallens-ekonomi/hushallens-inkomster-tillgangar-och-skulder/inkomster-och-skatter/pong/statistiknyhet/preliminar-manatlig-inkomststatistik-2026m07-2026m09/",
+    "rights_url": "https://www.scb.se/om-scb/om-scb.se-och-anvandningsvillkor/",
+    "permission": "translate",
+    "rights_verified": true,
+    "domestic_verified": true,
+    "complete_text_verified": true,
+    "conditions_met": true
+  }
+}

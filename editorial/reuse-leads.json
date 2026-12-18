@@ -1,0 +1,382 @@
+[
+  {
+    "code": "AR",
+    "country": "Argentina",
+    "publisher_example": "https://www.argentina.gob.ar/noticias/verificacion-transporte-de-agroalimentos-vegetales-y-ganado-en-pie-en-rutas-de-la-pampa-y",
+    "rights_reference": "https://www.argentina.gob.ar/terminos-y-condiciones",
+    "source_type": "official news release",
+    "lane_hint": "translate",
+    "historical_date": "2026-12-16",
+    "note": "CC BY 4.0 unless specifically excluded."
+  },
+  {
+    "code": "AU",
+    "country": "Australia",
+    "publisher_example": "https://www.abs.gov.au/statistics/economy/national-accounts/quarterly-tourism-labour-statistics/sep-2026",
+    "rights_reference": "https://www.abs.gov.au/website-privacy-copyright-and-disclaimer",
+    "source_type": "official statistical release",
+    "lane_hint": "copy",
+    "historical_date": "2026-12-16",
+    "note": "CC BY 4.0; preserve data/source and exclude third-party assets."
+  },
+  {
+    "code": "AT",
+    "country": "Austria",
+    "publisher_example": "https://www.statistik.at/fileadmin/announcement/2026/12/20261216SozialeKrisenfolgen2026HJ2EN.pdf",
+    "rights_reference": "https://www.statistik.at/en/about-us/responsibilities-and-principles/legal-basis/website-information",
+    "source_type": "official statistical release",
+    "lane_hint": "copy",
+    "historical_date": "2026-12-16",
+    "note": "Explicit use with source credit; separate the underlying jointly authored report."
+  },
+  {
+    "code": "BR",
+    "country": "Brazil",
+    "publisher_example": "https://agenciabrasil.ebc.com.br/en/economia/noticia/2026-12/brazil-passes-law-imposing-tax-big-tech-companies",
+    "rights_reference": "https://agenciabrasil.ebc.com.br/sobre",
+    "source_type": "public news agency journalism",
+    "lane_hint": "copy",
+    "historical_date": "2026-12-16",
+    "note": "Own published English version only; translation Fabrício Ferreira; noncommercial journalism with source credit; exclude third-party art."
+  },
+  {
+    "code": "CA",
+    "country": "Canada",
+    "publisher_example": "https://www150.statcan.gc.ca/n1/daily-quotidien/261216/dq261216a-eng.htm",
+    "rights_reference": "https://www.statcan.gc.ca/en/terms-conditions/open-licence",
+    "source_type": "official statistical release",
+    "lane_hint": "copy",
+    "historical_date": "2026-12-16",
+    "note": "Statistics Canada Open Licence; no implied endorsement."
+  },
+  {
+    "code": "CO",
+    "country": "Colombia",
+    "publisher_example": "https://www.dane.gov.co/files/operaciones/SIPSA/bol-SIPSADiario-16dic2026.pdf",
+    "rights_reference": "https://www.dane.gov.co/index.php/terminos-y-condiciones",
+    "source_type": "official statistical bulletin",
+    "lane_hint": "translate",
+    "historical_date": "2026-12-16",
+    "note": "Authorizes reuse and transformation with exact DANE credit; translate complete owned prose, check tables/graphics."
+  },
+  {
+    "code": "CZ",
+    "country": "Czechia",
+    "publisher_example": "https://csu.gov.cz/rychle-informace/producer-price-indices-november-2026",
+    "rights_reference": "https://csu.gov.cz/conditions_for_use_and_further_dissemination",
+    "source_type": "official statistical release",
+    "lane_hint": "copy",
+    "historical_date": "2026-12-16",
+    "note": "CC BY 4.0; no third-party material."
+  },
+  {
+    "code": "ET",
+    "country": "Ethiopia",
+    "publisher_example": "https://news.mongabay.com/2026/12/in-ethiopia-elephant-conflict-measures-offer-some-relief-with-locals-awaiting-lasting-solutions/",
+    "rights_reference": "https://news.mongabay.com/copyright/creative-commons/",
+    "source_type": "independent reporting",
+    "lane_hint": "copy",
+    "historical_date": "2026-12-16",
+    "note": "Unchanged English only; preserve links, credits and canonical."
+  },
+  {
+    "code": "FI",
+    "country": "Finland",
+    "publisher_example": "https://stat.fi/en/publication/cmg4x4resklnr07w06sesve3n",
+    "rights_reference": "https://stat.fi/en/about-us/get-to-know-statistics-finland/legislation/terms-of-use",
+    "source_type": "official statistical release",
+    "lane_hint": "copy",
+    "historical_date": "2026-12-16",
+    "note": "CC BY 4.0 government content."
+  },
+  {
+    "code": "FR",
+    "country": "France",
+    "publisher_example": "https://www.insee.fr/fr/statistiques/9192818",
+    "rights_reference": "https://www.insee.fr/fr/information/2008466?page=copyright.htm",
+    "source_type": "official statistical release",
+    "lane_hint": "translate",
+    "historical_date": "2026-12-16",
+    "note": "Etalab 2.0; mark adaptation and specify Insee and date."
+  },
+  {
+    "code": "GE",
+    "country": "Georgia",
+    "publisher_example": "https://www.geostat.ge/en/single-news/3929/average-monthly-nominal-earnings-of-employees-iii-quarter-2026",
+    "rights_reference": "https://www.geostat.ge/en/page/monacemta-gamoyenebis-pirobebi",
+    "source_type": "official statistical release",
+    "lane_hint": "copy",
+    "historical_date": "2026-12-16",
+    "note": "Geostat expressly permits reuse; preserve attribution."
+  },
+  {
+    "code": "DE",
+    "country": "Germany",
+    "publisher_example": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_438_621.html",
+    "rights_reference": "https://www.destatis.de/EN/Service/Legal-Notice/CopyrightGeneral.html",
+    "source_type": "official statistical release",
+    "lane_hint": "translate",
+    "historical_date": "2026-12-16",
+    "note": "Identify translation, publish metadata and attribution."
+  },
+  {
+    "code": "IS",
+    "country": "Iceland",
+    "publisher_example": "https://old.statice.is/publications/news-archive/national-accounts/tourism-satellite-accounts-2025-16350/",
+    "rights_reference": "https://statice.is/publications/open-data-access/",
+    "source_type": "official statistical release",
+    "lane_hint": "copy",
+    "historical_date": "2026-12-16",
+    "note": "CC BY 4.0; credit Statistics Iceland."
+  },
+  {
+    "code": "IN",
+    "country": "India",
+    "publisher_example": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350283&lang=1&reg=6",
+    "rights_reference": "https://www.pib.gov.in/content/3604_2_CopyrightPolicy.aspx?lang=1&reg=3",
+    "source_type": "official news release",
+    "lane_hint": "copy",
+    "historical_date": "2026-12-16",
+    "note": "Accurate unchanged text with source, excluding third-party material."
+  },
+  {
+    "code": "ID",
+    "country": "Indonesia",
+    "publisher_example": "https://theconversation.com/from-personal-piety-to-political-passivity-how-salafism-shapes-responses-to-inequality-in-indonesia-299099",
+    "rights_reference": "https://theconversation.com/global/republishing-guidelines",
+    "source_type": "independent explanatory journalism",
+    "lane_hint": "copy",
+    "historical_date": "2026-12-16",
+    "note": "Only already-published English version unchanged; preserve all publisher conditions."
+  },
+  {
+    "code": "IE",
+    "country": "Ireland",
+    "publisher_example": "https://www.cso.ie/en/releasesandpublications/ep/p-rppi/residentialpropertypriceindexoctober2026/",
+    "rights_reference": "https://www.cso.ie/en/aboutus/whoweare/copyrightpolicy/",
+    "source_type": "official statistical release",
+    "lane_hint": "copy",
+    "historical_date": "2026-12-16",
+    "note": "Confirm scope of licensed statistics; exclude logo and third-party material."
+  },
+  {
+    "code": "IT",
+    "country": "Italy",
+    "publisher_example": "https://www.istat.it/en/press-release/consumer-prices-november-2026/",
+    "rights_reference": "https://www.istat.it/en/legal-notice/",
+    "source_type": "official statistical release",
+    "lane_hint": "copy",
+    "historical_date": "2026-12-16",
+    "note": "CC BY 4.0; source PDF includes extended data."
+  },
+  {
+    "code": "JP",
+    "country": "Japan",
+    "publisher_example": "https://www.mhlw.go.jp/stf/newpage_77975.html",
+    "rights_reference": "https://www.mhlw.go.jp/chosakuken/",
+    "source_type": "official news release",
+    "lane_hint": "translate",
+    "historical_date": "2026-12-16",
+    "note": "Public Data License 1.0, mark translation; do not ingest attachments/third-party assets."
+  },
+  {
+    "code": "KG",
+    "country": "Kyrgyzstan",
+    "publisher_example": "https://www.stat.gov.kg/ru/news/v-yanvare-noyabre-2026-goda-obespechen-rost-valovogo-vnutrennego-produkta/",
+    "rights_reference": "https://stat.gov.kg/en/ATTRIBUTION-NONCOMMERCIAL-SHAREALIKE-4-INTERNATIONAL/",
+    "source_type": "official statistical release",
+    "lane_hint": "translate",
+    "historical_date": "2026-12-16",
+    "note": "Conditional on noncommercial use; translation same license."
+  },
+  {
+    "code": "MV",
+    "country": "Maldives",
+    "publisher_example": "https://presidency.gov.mv/Press/Article/37965",
+    "rights_reference": "https://presidency.gov.mv/Home/CopyrightPolicy/",
+    "source_type": "official news release",
+    "lane_hint": "copy",
+    "historical_date": "2026-12-16",
+    "note": "Government material only; exclude third-party assets."
+  },
+  {
+    "code": "MX",
+    "country": "Mexico",
+    "publisher_example": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/iocp/iocp2026_12.pdf",
+    "rights_reference": "https://www.inegi.org.mx/contenidos/inegi/doc/terminos_info.pdf",
+    "source_type": "official statistical release",
+    "lane_hint": "translate",
+    "historical_date": "2026-12-16",
+    "note": "Source-specific adaptation permission; retain metadata."
+  },
+  {
+    "code": "NL",
+    "country": "Netherlands",
+    "publisher_example": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/16/staatssecretaris-aerdts-start-onderzoek-naar-risicos-ai-speelgoed-voor-kinderen",
+    "rights_reference": "https://www.rijksoverheid.nl/service/copyright",
+    "source_type": "official news release",
+    "lane_hint": "translate",
+    "historical_date": "2026-12-16",
+    "note": "CC0. Full Dutch-to-English body in local preview."
+  },
+  {
+    "code": "NZ",
+    "country": "New Zealand",
+    "publisher_example": "https://www.stats.govt.nz/news/current-account-deficit-4-5-billion-in-the-september-2026-quarter/",
+    "rights_reference": "https://www.stats.govt.nz/about-us/copyright/",
+    "source_type": "official statistical release",
+    "lane_hint": "copy",
+    "historical_date": "2026-12-16",
+    "note": "CC BY 4.0; entire written body in local preview."
+  },
+  {
+    "code": "NO",
+    "country": "Norway",
+    "publisher_example": "https://www.ssb.no/kultur-og-fritid/kultur/artikler/stadig-okende-bruk-av-ulike-kulturtilbud-i-2025",
+    "rights_reference": "https://www.ssb.no/en/diverse/lisens",
+    "source_type": "official statistical release",
+    "lane_hint": "translate",
+    "historical_date": "2026-12-16",
+    "note": "CC BY 4.0; preserve author/credit."
+  },
+  {
+    "code": "PE",
+    "country": "Peru",
+    "publisher_example": "https://news.mongabay.com/2026/12/peru-rebrands-amazon-waterway-controversial-dredging/",
+    "rights_reference": "https://news.mongabay.com/copyright/creative-commons/",
+    "source_type": "independent reporting",
+    "lane_hint": "copy",
+    "historical_date": "2026-12-16",
+    "note": "Unchanged English only; preserve links, credits and canonical."
+  },
+  {
+    "code": "PH",
+    "country": "Philippines",
+    "publisher_example": "https://pia.gov.ph/news/marcos-cites-role-of-free-press-in-strengthening-philippine-democracy/",
+    "rights_reference": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/4371",
+    "source_type": "official agency reporting",
+    "lane_hint": "copy",
+    "historical_date": "2026-12-16",
+    "note": "Government work; noncommercial only without approval; PIA-owned text only."
+  },
+  {
+    "code": "PL",
+    "country": "Poland",
+    "publisher_example": "https://www.gov.pl/web/edukacja/list-wiceminister-katarzyny-lubnauer-do-dyrektorow-i-nauczycieli-szkol-ponadpodstawowych",
+    "rights_reference": "https://www.gov.pl/web/gov/prawa-autorskie",
+    "source_type": "official education ministry letter",
+    "lane_hint": "translate",
+    "historical_date": "2026-12-16",
+    "note": "CC BY 3.0 Poland unless stated; exclude attachments until cleared."
+  },
+  {
+    "code": "SK",
+    "country": "Slovakia",
+    "publisher_example": "https://slovak.statistics.sk/wps/portal/ext/products/informationmessages/inf_sprava_detail/%21ut/p/z1/tZNdc6IwFIZ_TS8zOfmAxEtADShFAbElNzsouGWtaCvDbv_9xl13psrUTi82XBDIc85JzvsGa_yIdVN09feirfdN8Wy-c21_i0UgXZc4AG7IIJhM08j3xlRlFn64BGSUjCBYOHOVTDgBbmFtlpfh_O_yzPyFYOw54C5iRof_4m8A-iK9u6QQiCgh0zhWU8J79XvARX0lFgSCKEqzpYwZt-h1_T6gb59_iTXW66Y9tE8436-OxROqGlQ3G1Rs2zswk_3rznSzayp0PLwW3dsddMeq3Zo3ZcBKm1mISsYQ3wgbScoJYpaQHMrVSlbrU_rDui5xviabghZliSgUFeKkspAsNjayWEmFJJwPaHndjv5-T8eBD4YDJl7_QTzl-FyEADJUFgSOnyWDmDFw2Bm4kUNfa-6cJE0zb3yfUlvxM_DOM0PXaBaKWAYum7m0B1yKmokzME7n1Blw5Q2T2di4zqMyDW0Kyv4EAHJdQvmZNLq7oNQgJNwVvT1MPc8A1mJoLSM2H3GcVg3OTbvFh-0mAj90dfUTZ83JBM84_aKaPuDJZwY0N7T-8fKiHWPDfdNWv1r8-D98eNhlZuwke0PbZGQeeT9iXOe_AS3XFMI%21/dz/d5/L2dBISEvZ0FBIS9nQSEh/",
+    "rights_reference": "https://slovak.statistics.sk/ExportPdf2/PdfExportSrvlt?Document=c9cff4d5-f31d-4f12-a5e9-ba6fa5773578",
+    "source_type": "official statistical release",
+    "lane_hint": "copy",
+    "historical_date": "2026-12-16",
+    "note": "CC BY 4.0; no implied endorsement."
+  },
+  {
+    "code": "SI",
+    "country": "Slovenia",
+    "publisher_example": "https://www.stat.si/StatWeb/hi/News/Index/14825",
+    "rights_reference": "https://www.stat.si/StatWeb/En/StaticPages/Index/Copyright",
+    "source_type": "official statistical release",
+    "lane_hint": "copy",
+    "historical_date": "2026-12-16",
+    "note": "Source SURS, use English mode."
+  },
+  {
+    "code": "ZA",
+    "country": "South Africa",
+    "publisher_example": "https://www.sanews.gov.za/south-africa/mashatile-says-economic-justice-key-meaningful-reconciliation",
+    "rights_reference": "https://www.sanews.gov.za/content/sa-news",
+    "source_type": "official agency reporting",
+    "lane_hint": "copy",
+    "historical_date": "2026-12-16",
+    "note": "Agency expressly allows media reuse with attribution; also check user policy."
+  },
+  {
+    "code": "KR",
+    "country": "South Korea",
+    "publisher_example": "https://www.korea.kr/news/policyNewsView.do?newsId=148978145",
+    "rights_reference": "https://www.kogl.or.kr/info/license.do?lCode=1",
+    "source_type": "official policy reporting",
+    "lane_hint": "translate",
+    "historical_date": "2026-12-16",
+    "note": "KOGL type 1 text only; mark translated; no implied endorsement."
+  },
+  {
+    "code": "ES",
+    "country": "Spain",
+    "publisher_example": "https://www.ine.es/dyngs/Prensa/ETDP1026.htm",
+    "rights_reference": "https://www.ine.es/aviso_legal/",
+    "source_type": "official statistical release",
+    "lane_hint": "translate",
+    "historical_date": "2026-12-16",
+    "note": "Check INE-owned text only; credit and indicate translation."
+  },
+  {
+    "code": "SE",
+    "country": "Sweden",
+    "publisher_example": "https://www.scb.se/hitta-statistik/statistik-efter-amne/hushallens-ekonomi/hushallens-inkomster-tillgangar-och-skulder/inkomster-och-skatter/pong/statistiknyhet/preliminar-manatlig-inkomststatistik-2026m07-2026m09/",
+    "rights_reference": "https://www.scb.se/om-scb/om-scb.se-och-anvandningsvillkor/",
+    "source_type": "official statistical release",
+    "lane_hint": "translate",
+    "historical_date": "2026-12-16",
+    "note": "CC BY 4.0; source Statistics Sweden."
+  },
+  {
+    "code": "TW",
+    "country": "Taiwan",
+    "publisher_example": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=343958",
+    "rights_reference": "https://www.moi.gov.tw/cp.aspx?n=10954",
+    "source_type": "official news release",
+    "lane_hint": "translate",
+    "historical_date": "2026-12-16",
+    "note": "MOI attribution terms allow adaptation. Label independent translation."
+  },
+  {
+    "code": "GB",
+    "country": "United Kingdom",
+    "publisher_example": "https://www.gov.uk/government/news/first-cut-to-licence-fee-in-history-brings-price-down-for-millions-of-households",
+    "rights_reference": "https://www.gov.uk/help/terms-conditions",
+    "source_type": "official news release",
+    "lane_hint": "copy",
+    "historical_date": "2026-12-16",
+    "note": "OGL v3; retain required credit and link. Guardian and AP independently reported topic."
+  },
+  {
+    "code": "US",
+    "country": "United States",
+    "publisher_example": "https://stateline.org/2026/12/16/beset-by-cyberattacks-outgunned-states-brace-for-an-ai-crisis/",
+    "rights_reference": "https://statesnewsroom.com/republishing-guidelines/",
+    "source_type": "independent reporting",
+    "lane_hint": "copy",
+    "historical_date": "2026-12-16",
+    "note": "Preserve author, links and credits; no story-targeted ads or paywall."
+  },
+  {
+    "code": "UZ",
+    "country": "Uzbekistan",
+    "publisher_example": "https://republish.uz/en/ekonomika/news-53632/",
+    "rights_reference": "https://republish.uz/en/about/",
+    "source_type": "independent reporting",
+    "lane_hint": "copy",
+    "historical_date": "2026-12-16",
+    "note": "Use publisher's own English text, name Republish.uz and place active link by second paragraph; exclude third-party photo."
+  },
+  {
+    "code": "VN",
+    "country": "Vietnam",
+    "publisher_example": "https://news.mongabay.com/2026/12/where-vietnam-lost-its-last-rhino-tourism-offers-a-new-path-to-conservation/",
+    "rights_reference": "https://news.mongabay.com/copyright/creative-commons/",
+    "source_type": "independent reporting",
+    "lane_hint": "copy",
+    "historical_date": "2026-12-16",
+    "note": "Unchanged English only; preserve links, credits and canonical."
+  }
+]

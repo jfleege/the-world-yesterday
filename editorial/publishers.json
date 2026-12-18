@@ -78,7 +78,7 @@
     "feeds": [
       {
         "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/",
-        "outlet": "RT\u00c9 News",
+        "outlet": "RTÉ News",
         "owner": "rte",
         "hosts": [
           "www.rte.ie",
@@ -113,6 +113,20 @@
         "hosts": [
           "www.npr.org",
           "npr.org"
+        ],
+        "scope": "domestic"
+      }
+    ]
+  },
+  "SE": {
+    "timezone": "Europe/Stockholm",
+    "feeds": [
+      {
+        "url": "https://www.scb.se/feed/statistiknyheter",
+        "outlet": "Statistics Sweden",
+        "owner": "statistics-sweden",
+        "hosts": [
+          "www.scb.se"
         ],
         "scope": "domestic"
       }

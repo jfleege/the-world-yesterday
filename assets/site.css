@@ -21,3 +21,5 @@ nav .brand .wordmark{width:214px;height:auto;flex:0 1 auto}
 .rail .brief-filter input{width:auto;margin:0;accent-color:var(--accent)}
 #countries .has-brief{margin:3px 0 0;font-size:.68rem;font-weight:650}
 @media(max-width:580px){#countries{max-height:none}}
+
+.rail-summary{display:block;margin-top:.4rem;font-size:.84em;color:#4d605e}.reader-credit{color:#4d605e;font-size:.9rem}
