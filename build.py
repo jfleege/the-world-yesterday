@@ -1,4 +1,4 @@
-"""Build the static sample edition with no dependencies or network access."""
+"""Build a static reading edition with no dependencies or network access."""
 
 import argparse
 import json
@@ -16,6 +16,10 @@ REUSE = {
     "CC-BY-4.0": "https://creativecommons.org/licenses/by/4.0/",
     "CC-BY-SA-4.0": "https://creativecommons.org/licenses/by-sa/4.0/",
     "CC0-1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "ETALAB-2.0": "https://www.etalab.gouv.fr/licence-ouverte-open-licence",
+    "PDL-1.0-JP": "https://www.digital.go.jp/en/resources/open_data/public_data_license_v1.0",
+    "TW-MOI-OPEN": "https://www.moi.gov.tw/cp.aspx?n=10954",
+    "DESTATIS-TERMS": "https://www.destatis.de/EN/Service/Legal-Notice/CopyrightGeneral.html",
 }
 
 
@@ -47,14 +51,33 @@ def translation_credit(translation, primary):
     return (f'Translated into English by {escape(translator)} from '
             f'<cite>{escape(title)}</cite> ({escape(language)}), by {escape(author)} '
             f'for {escape(primary["label"])}. {reuse} '
-            f'<a href="{evidence}">Reuse source</a>.')
+            f'<a href="{evidence}">Reuse source</a>.' + (" " + escape(required_text(translation, "presentation_note")) if translation.get("presentation_note") else ""))
 
 
 def story_content(story, primary, sample=True):
-    if "translation" not in story:
-        return ("Sample English brief" if sample else "English brief", "Read the brief",
-                [story["brief"], *story.get("context", [])],
-                "This English brief summarizes reporting from the sources below. It is not a full translation of the original article.")
+    if "translation" not in story and "full_english" not in story:
+        return ("Coverage gap", "", [],
+                "No full English article was cleared for this country in this edition.")
+    if "full_english" in story:
+        if "translation" in story or primary.get("language") != "English":
+            raise ValueError("English-original mode requires one English source")
+        original = story["full_english"]
+        paragraphs = original.get("paragraphs")
+        if (not isinstance(paragraphs, list) or not paragraphs or
+                not all(isinstance(p, str) and p.strip() for p in paragraphs)):
+            raise ValueError("An English original requires the complete article text")
+        reuse = required_text(original, "reuse")
+        if reuse not in REUSE:
+            raise ValueError("English original must use supported reuse terms")
+        evidence = https_link(required_text(original, "evidence_url"))
+        author = escape(required_text(primary, "author"))
+        source = escape(primary["label"])
+        note = f'Reproduced in its original English from {source}, by {author}. '
+        note += f'Original text: <a rel="license" href="{REUSE[reuse]}">{reuse}</a>. '
+        note += f'<a href="{evidence}">Reuse source</a>.'
+        if original.get("presentation_note"):
+            note += " " + escape(required_text(original, "presentation_note"))
+        return ("Full English article", "Read the full article", paragraphs, note)
     translation = story["translation"]
     paras = translation.get("paragraphs")
     if not isinstance(paras, list) or not paras or not all(isinstance(p, str) and p.strip() for p in paras):
@@ -99,6 +122,8 @@ def build(output: Path, edition_path: Path = ROOT / "content/sample-edition.json
             byline += f' · {primary["published"]}'
         mode, action, paragraphs, acknowledgement = story_content(story, primary, sample)
         story["action"] = action
+        story["paragraphs"] = paragraphs
+        story["credit_text"] = (f'{mode} · {primary["label"]} · {primary.get("published", stamp.isoformat())}')
         body = "".join(f"<p>{escape(p)}</p>" for p in paragraphs)
         files[story["href"]] = render(brief, **common, ROOT="../../", BYLINE=escape(byline),
                                       BODY=body, SOURCES="".join(credits), MODE=mode,
@@ -106,10 +131,10 @@ def build(output: Path, edition_path: Path = ROOT / "content/sample-edition.json
                                           key.upper(): escape(story[key]) for key in ("title", "country", "region", "topic")
                                       })
     # Escape '<' so text cannot close the JSON script element.
-    cards = [{key: story[key] for key in ("code", "country", "region", "topic", "title", "brief", "href", "action")}
-             for story in stories]
+    cards = [{key: story[key] for key in ("code", "country", "region", "topic", "title", "brief", "href", "action", "paragraphs", "credit_text")}
+             for story in stories if story["paragraphs"]]
     payload = json.dumps(cards, ensure_ascii=False).replace("<", "\\u003c")
-    files["index.html"] = render((ROOT / "templates/home.html").read_text(), **common, ROOT="", STORIES=payload, EDITION_NOTE=("This sample edition illustrates the layout. These stories are not verified national rankings." if sample else "This edition features selected stories from monitored local publishers, not a ranking of national readership."), COUNTRIES=json.dumps(countries, ensure_ascii=False).replace("<", "\\u003c"))
+    files["index.html"] = render((ROOT / "templates/home.html").read_text(), **common, ROOT="", STORIES=payload, EDITION_NOTE=("This preview demonstrates full-text reading with cleared sources; it is not a national readership ranking." if sample else "This edition shows only full English texts cleared for reuse, not a ranking of national readership."), COUNTRIES=json.dumps(countries, ensure_ascii=False).replace("<", "\\u003c"))
     for name, html in files.items():
         path = output / name
         path.parent.mkdir(parents=True, exist_ok=True)

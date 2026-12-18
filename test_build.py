@@ -8,7 +8,7 @@ from build import build, story_content
 
 
 class BuildTests(TestCase):
-    def test_every_country_links_to_standalone_brief(self):
+    def test_country_directory_excludes_unlicensed_articles(self):
         with TemporaryDirectory() as folder:
             out = Path(folder)
             build(out)
@@ -21,20 +21,10 @@ class BuildTests(TestCase):
             self.assertEqual({row["code"] for row in directory if row.get("additional")}, {"TW", "XK", "CK", "NU"})
             self.assertTrue({"PS", "VA", "SS", "TL"}.issubset({row["code"] for row in directory}))
             self.assertTrue({row["code"] for row in entries}.issubset({row["code"] for row in directory}))
-            self.assertEqual(len(entries), 12)
-            self.assertEqual(len({row["href"] for row in entries}), 12)
-            fixture = Path(__file__).resolve().parent / "content/sample-edition.json"
-            sources = {s["code"]: s["sources"] for s in json.loads(fixture.read_text())["stories"]}
-            for row in entries:
-                f = out / row["href"]
-                html = f.read_text()
-                self.assertIn("Sources &amp; credits", html)
-                self.assertIn("not a full translation", html)
-                self.assertIn(sources[row["code"]][0]["url"], html)
-                self.assertIn(sources[row["code"]][0]["language"], html)
-                for target in re.findall(r'(?:href|src)="(\.\./[^"]+)"', html):
-                    self.assertTrue((f.parent / target).is_file(), target)
-                self.assertNotIn("@@", html)
+            self.assertEqual(entries, [])
+            legacy = (out / "briefs/2026-12-15/kr.html").read_text()
+            self.assertIn("No full English article was cleared", legacy)
+            self.assertNotIn("shopping", legacy)
             self.assertTrue((out / "assets/twy.svg").is_file())
             self.assertNotIn("@@", home)
 
@@ -57,3 +47,15 @@ class BuildTests(TestCase):
             story_content({"translation": {"translator": "TWY", "reuse": "CC-BY-ND-4.0",
                                            "evidence_url": "https://example.org/licence",
                                            "paragraphs": ["Example translation."]}}, primary)
+
+    def test_english_original_with_reuse_rights(self):
+        primary = {"label": "Example News", "author": "Reporter", "language": "English"}
+        article = {"paragraphs": ["Entire original text."], "reuse": "CC-BY-4.0",
+                   "evidence_url": "https://example.org/terms"}
+        mode, _, paragraphs, credit = story_content({"full_english": article}, primary)
+        self.assertEqual(mode, "Full English article")
+        self.assertEqual(paragraphs, article["paragraphs"])
+        self.assertIn("CC-BY-4.0", credit)
+        article["reuse"] = "unknown"
+        with self.assertRaises(ValueError):
+            story_content({"full_english": article}, primary)

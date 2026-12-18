@@ -53,11 +53,14 @@ def items(feed, target, tz, downloader=fetch):
     feed_url = feed["url"]
     data, _ = downloader(feed_url, set(feed["hosts"]) | {urlsplit(feed_url).hostname})
     tree = ElementTree.fromstring(data)
-    for rank, item in enumerate(tree.findall(".//item")):
+    atom = "{http://www.w3.org/2005/Atom}"
+    entries = tree.findall(".//item") or tree.findall(f".//{atom}entry")
+    for rank, item in enumerate(entries):
         try:
-            stamp = pub_time(item.findtext("pubDate", ""))
-            title = item.findtext("title", "").strip()
-            raw_link = item.findtext("link", "").strip()
+            stamp = pub_time(item.findtext("pubDate") or item.findtext(f"{atom}published") or "")
+            title = (item.findtext("title") or item.findtext(f"{atom}title") or "").strip()
+            link = next((el for el in item.findall(f"{atom}link") if el.get("rel", "alternate") == "alternate"), None)
+            raw_link = (item.findtext("link") or (link.get("href","") if link is not None else "")).strip()
             url = publisher_url(raw_link, set(feed["hosts"]))
         except (ValueError, TypeError, OverflowError):
             continue
@@ -67,7 +70,7 @@ def items(feed, target, tz, downloader=fetch):
                 "owner": feed["owner"], "scope": feed["scope"], "published": stamp.isoformat(),
                 "feed_order": rank,
                 "byline": item.findtext("{http://purl.org/dc/elements/1.1/}creator"),
-                "language": tree.findtext(".//language"),
+                "language": tree.findtext(".//language") or tree.get("{http://www.w3.org/XML/1998/namespace}lang"),
             }
 
 
